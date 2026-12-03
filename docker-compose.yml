@@ -1,0 +1,29 @@
+services:
+  db:
+    image: mysql:8.4
+    environment: {MYSQL_DATABASE: insureai, MYSQL_USER: insureai, MYSQL_PASSWORD: insureai, MYSQL_ROOT_PASSWORD: root}
+    volumes: [dbdata:/var/lib/mysql]
+    healthcheck: {test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot"], interval: 5s, retries: 20}
+  redis:
+    image: redis:7-alpine
+    healthcheck: {test: ["CMD", "redis-cli", "ping"], interval: 5s, retries: 10}
+  web:
+    build: ./backend
+    env_file: ./backend/.env
+    command: sh -c "python manage.py migrate --noinput && python manage.py collectstatic --noinput && gunicorn config.wsgi:application -b 0.0.0.0:8000 --workers 3 --timeout 60"
+    ports: ["8000:8000"]
+    volumes: [media:/app/media]
+    depends_on: {db: {condition: service_healthy}, redis: {condition: service_healthy}}
+    healthcheck: {test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8000/api/health/')"], interval: 15s, retries: 5}
+  worker:
+    build: ./backend
+    env_file: ./backend/.env
+    command: celery -A config worker -l info -Q default,ocr,ai,notify,payments --concurrency 4
+    volumes: [media:/app/media]
+    depends_on: [web]
+  beat:
+    build: ./backend
+    env_file: ./backend/.env
+    command: celery -A config beat -l info
+    depends_on: [web]
+volumes: {dbdata: {}, media: {}}
