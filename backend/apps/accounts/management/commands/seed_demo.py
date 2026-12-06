@@ -1,5 +1,6 @@
 from datetime import timedelta
 
+from django.conf import settings
 from django.core.management.base import BaseCommand
 from django.utils import timezone
 
@@ -51,6 +52,10 @@ class Command(BaseCommand):
                 premium_amount=premium, vehicle=veh, property=prop, members_covered=4 if line == 'health' else 1,
                 start_date=today - timedelta(days=200), end_date=today + timedelta(days=165)))
         self.stdout.write(self.style.SUCCESS('Demo data ready.'))
+        if not settings.DEBUG:                   # hosted servers: never write passwords into logs (they are in the README)
+            accounts = ['demo@insureai.com', 'adjuster@insureai.com', 'senior@insureai.com' if options['skip_admin'] else 'admin@insureai.com']
+            self.stdout.write('  Accounts created: ' + ', '.join(accounts))
+            return
         self.stdout.write('  User     demo@insureai.com      / Demo@12345')
         self.stdout.write('  Adjuster adjuster@insureai.com  / Adjuster@123')
         if options['skip_admin']:
