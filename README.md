@@ -19,20 +19,20 @@ These are throw-away demo accounts. Please don't upload real personal documents 
 
 <table>
   <tr>
-    <td><img src="docs/screenshots/dashboard.png" alt="Policyholder dashboard" width="420"><br><sub>Policyholder dashboard</sub></td>
-    <td><img src="docs/screenshots/new-claim.png" alt="Filing a claim" width="420"><br><sub>Filing a claim</sub></td>
+    <td><img src="https://res.cloudinary.com/uqubvvty/image/upload/v1796968520/Screenshot_2026-12-11_111326_vmjgg6.png" alt="Policyholder dashboard" width="420"><br><sub>Policyholder dashboard</sub></td>
+    <td><img src="https://res.cloudinary.com/uqubvvty/image/upload/v1796968699/Screenshot_2026-12-11_111836_rnjctf.png" alt="Filing a claim" width="420"><br><sub>Filing a claim</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/evidence-ocr.png" alt="Documents with OCR results" width="420"><br><sub>Uploaded documents, with the OCR result next to each one</sub></td>
-    <td><img src="docs/screenshots/adjuster-queue.png" alt="Adjuster dashboard and review queue" width="420"><br><sub>Adjuster dashboard and review queue</sub></td>
+    <td><img src="https://res.cloudinary.com/uqubvvty/image/upload/v1796968831/Screenshot_2026-12-11_112059_iaqjro.png" alt="Documents with OCR results" width="420"><br><sub>Uploaded documents, with the OCR result next to each one</sub></td>
+    <td><img src="https://res.cloudinary.com/uqubvvty/image/upload/v1796968892/Screenshot_2026-12-11_112000_ddtlke.png" alt="Adjuster dashboard and review queue" width="420"><br><sub>Adjuster dashboard and review queue</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/ai-analysis.png" alt="AI analysis with fraud flags" width="420"><br><sub>What the adjuster sees: AI analysis, fraud score and the reasons behind it</sub></td>
-    <td><img src="docs/screenshots/photo-check.png" alt="Unrelated photo caught by the vision model" width="420"><br><sub>An unrelated photo caught by the vision check</sub></td>
+    <td><img src="[docs/screenshots/ai-analysis.png](https://res.cloudinary.com/uqubvvty/image/upload/v1796968928/Screenshot_2026-12-11_112106_xfubtw.png)" alt="AI analysis with fraud flags" width="420"><br><sub>What the adjuster sees: AI analysis, fraud score and the reasons behind it</sub></td>
+    <td><img src="https://res.cloudinary.com/uqubvvty/image/upload/v1796968928/Screenshot_2026-12-11_112106_xfubtw.png" alt="Unrelated photo caught by the vision model" width="420"><br><sub>An unrelated photo caught by the vision check</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/review-form.png" alt="Adjuster review form" width="420"><br><sub>Adjuster decision form</sub></td>
-    <td><img src="docs/screenshots/claim-timeline.png" alt="Claim timeline after settlement" width="420"><br><sub>What the claimant sees: timeline, payout and PDF report</sub></td>
+    <td><img src="https://res.cloudinary.com/uqubvvty/image/upload/v1796968983/Screenshot_2026-12-11_112155_ongtx7.png" alt="Adjuster review form" width="420"><br><sub>Adjuster decision form</sub></td>
+    <td><img src="https://res.cloudinary.com/uqubvvty/image/upload/v1796968998/Screenshot_2026-12-11_112257_exvkhv.png" alt="Claim timeline after settlement" width="420"><br><sub>What the claimant sees: timeline, payout and PDF report</sub></td>
   </tr>
 </table>
 
