@@ -27,7 +27,7 @@ These are throw-away demo accounts. Please don't upload real personal documents 
     <td><img src="https://res.cloudinary.com/uqubvvty/image/upload/v1796968892/Screenshot_2026-12-11_112000_ddtlke.png" alt="Adjuster dashboard and review queue" width="420"><br><sub>Adjuster dashboard and review queue</sub></td>
   </tr>
   <tr>
-    <td><img src="[docs/screenshots/ai-analysis.png](https://res.cloudinary.com/uqubvvty/image/upload/v1796968928/Screenshot_2026-12-11_112106_xfubtw.png)" alt="AI analysis with fraud flags" width="420"><br><sub>What the adjuster sees: AI analysis, fraud score and the reasons behind it</sub></td>
+    <td><img src="https://res.cloudinary.com/uqubvvty/image/upload/v1796968928/Screenshot_2026-12-11_112106_xfubtw.png" alt="AI analysis with fraud flags" width="420"><br><sub>What the adjuster sees: AI analysis, fraud score and the reasons behind it</sub></td>
     <td><img src="https://res.cloudinary.com/uqubvvty/image/upload/v1796968928/Screenshot_2026-12-11_112106_xfubtw.png" alt="Unrelated photo caught by the vision model" width="420"><br><sub>An unrelated photo caught by the vision check</sub></td>
   </tr>
   <tr>
