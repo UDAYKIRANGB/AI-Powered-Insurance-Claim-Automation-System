@@ -28,7 +28,6 @@ These are throw-away demo accounts. Please don't upload real personal documents 
   </tr>
   <tr>
     <td><img src="https://res.cloudinary.com/uqubvvty/image/upload/v1796968928/Screenshot_2026-12-11_112106_xfubtw.png" alt="AI analysis with fraud flags" width="420"><br><sub>What the adjuster sees: AI analysis, fraud score and the reasons behind it</sub></td>
-    <td><img src="https://res.cloudinary.com/uqubvvty/image/upload/v1796968928/Screenshot_2026-12-11_112106_xfubtw.png" alt="Unrelated photo caught by the vision model" width="420"><br><sub>An unrelated photo caught by the vision check</sub></td>
   </tr>
   <tr>
     <td><img src="https://res.cloudinary.com/uqubvvty/image/upload/v1796968983/Screenshot_2026-12-11_112155_ongtx7.png" alt="Adjuster review form" width="420"><br><sub>Adjuster decision form</sub></td>
